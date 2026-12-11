@@ -1,0 +1,63 @@
+{
+  "name": "Brisa",
+  "display_name": "Brisa 微风",
+  "version": "1.5.13",
+  "updated_at": "2026-12-11",
+  "notes": "全新青瓷水彩 × 杂志极简官网 + 新增单击切换持续输入模式（免长按）+ Mac/Windows 双平台独立直连包 + 12 大行业完整词库泡泡 + 全面去 Emoji",
+  "zip_urls": [
+    "https://cdn.jsdelivr.net/gh/rachelggao-commits/brisa@main/downloads/Brisa-Mac-latest.zip",
+    "https://rachelggao-commits.github.io/brisa/downloads/Brisa-Mac-latest.zip"
+  ],
+  "zip_sha256": "91f532a6a1ca3178c3aa63bd496ad10b9dd92cc4a0b4137b06e7bb975b3ca441",
+  "win_zip_urls": [
+    "https://cdn.jsdelivr.net/gh/rachelggao-commits/brisa@main/downloads/Brisa-Win-latest.zip",
+    "https://rachelggao-commits.github.io/brisa/downloads/Brisa-Win-latest.zip"
+  ],
+  "win_zip_sha256": "2967ffe91360b9c9eb11caea5af4b1ca365787e98a76f49bd1cd4a3fc571cd1d",
+  "market_vocab_urls": [
+    "https://cdn.jsdelivr.net/gh/rachelggao-commits/brisa@main/market_vocab.json",
+    "https://rachelggao-commits.github.io/brisa/market_vocab.json"
+  ],
+  "files": [
+    {
+      "rel": "avi_standalone_mac.py",
+      "sha256": "aa1d8f47e618b99d9e8b7b46e0c8b8b66433b46bbe0b5b1a47d2895c3b23fe42",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/rachelggao-commits/brisa@main/app/avi_standalone_mac.py",
+        "https://rachelggao-commits.github.io/brisa/app/avi_standalone_mac.py"
+      ]
+    },
+    {
+      "rel": "avi/onboarding_ui.py",
+      "sha256": "704a9260ab322b55f2595e9f86bf0a1c6d2c814067afbb57a3262fa10fb46b98",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/rachelggao-commits/brisa@main/app/avi/onboarding_ui.py",
+        "https://rachelggao-commits.github.io/brisa/app/avi/onboarding_ui.py"
+      ]
+    },
+    {
+      "rel": "avi/edit_learner.py",
+      "sha256": "cc52e8ddd9eb5fb0861da0c0951ca57155bba848c707e7c306c29fa10f81f026",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/rachelggao-commits/brisa@main/app/avi/edit_learner.py",
+        "https://rachelggao-commits.github.io/brisa/app/avi/edit_learner.py"
+      ]
+    },
+    {
+      "rel": "avi/native_window.py",
+      "sha256": "c192c3d9cea3613e583057205a8a5ae2b3ef097ff330e925ae4fbe66c57783bf",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/rachelggao-commits/brisa@main/app/avi/native_window.py",
+        "https://rachelggao-commits.github.io/brisa/app/avi/native_window.py"
+      ]
+    },
+    {
+      "rel": "avi/dictionary.py",
+      "sha256": "29846f6526dc2d08fb112538549c768b492e9a25cbe66b0af94fd9fba2a5f385",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/rachelggao-commits/brisa@main/app/avi/dictionary.py",
+        "https://rachelggao-commits.github.io/brisa/app/avi/dictionary.py"
+      ]
+    }
+  ]
+}
